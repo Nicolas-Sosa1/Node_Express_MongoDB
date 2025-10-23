@@ -1,0 +1,45 @@
+[
+  {
+    "titulo": "Bohemian Rhapsody",
+    "artista": "Queen and Band",
+    "anioLanzamiento": 1975,
+    "genero": "Rock"
+  },
+  {
+    "titulo": "Billie Jean",
+    "artista": "Michael Jackson",
+    "anioLanzamiento": 1982,
+    "genero": "Pop"
+  },
+  {
+    "titulo": "Smells Like Teen Spirit",
+    "artista": "Nirvana Grunge Band",
+    "anioLanzamiento": 1991,
+    "genero": "Grunge"
+  },
+  {
+    "titulo": "Shape of You",
+    "artista": "Ed Sheeran Music",
+    "anioLanzamiento": 2017,
+    "genero": "Pop"
+  },
+  {
+    "titulo": "Lose Yourself",
+    "artista": "Marshall Mathers",
+    "anioLanzamiento": 2002,
+    "genero": "Rap"
+  },
+  {
+    "titulo": "Imagine",
+    "artista": "John Winston Lennon",
+    "anioLanzamiento": 1971,
+    "genero": "Rock"
+  },
+  {
+    "titulo": "Blinding Lights",
+    "artista": "The Weeknd Artist",
+    "anioLanzamiento": 2019,
+    "genero": "Synthpop"
+  }
+]
+
